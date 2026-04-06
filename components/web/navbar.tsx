@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button";
-// import { ThemeToggle } from "./theme-toggle";
+import { ThemeToggle } from "./theme-toggle";
+
 
 const Navbar = () => {
   return (
@@ -26,7 +27,7 @@ const Navbar = () => {
         <Link className={buttonVariants({variant: "secondary"})} href="/auth/login">
           Login
         </Link>
-        {/* <ThemeToggle /> */}
+        <ThemeToggle />
       </div>
     </nav>
   );
